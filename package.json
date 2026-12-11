@@ -1,0 +1,17 @@
+{
+  "name": "nobug",
+  "private": true,
+  "type": "module",
+  "description": "Turns a code change into a short list of plain statements you answer yes or no.",
+  "scripts": {
+    "test": "bun test",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@highlightjs/cdn-assets": "^11.12.0",
+    "typescript": "5.9.3"
+  },
+  "devDependencies": {
+    "@types/bun": "1.3.3"
+  }
+}
